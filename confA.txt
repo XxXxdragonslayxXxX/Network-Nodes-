@@ -1,0 +1,3 @@
+5000
+hello from A
+this is another line
